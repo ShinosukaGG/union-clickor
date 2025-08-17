@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Union Clickor</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/supermolot" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="left">
+      <img src="union-logo.svg" alt="Union" class="logo" id="logo">
+    </div>
+    <div class="title"><a href="#">Union Clickor</a></div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div class="heading">
+          <h1>Proving at the Speed of a Blink</h1>
+          <p>Union targets to prove once every <strong>200&nbsp;ms</strong>. Can you click faster?</p>
+        </div>
+        <div class="center">
+          <canvas id="cosmic"></canvas>
+          <div class="fx-layer" id="fx"></div>
+          <button id="clickBtn" class="click-btn">CLICK</button>
+          <div class="stats">
+            <div class="stat"><div class="label">Current Score</div><div class="value" id="currentScore">0</div></div>
+            <div class="stat"><div class="label">Highest Score</div><div class="value" id="highScore">0</div></div>
+          </div>
+          <button id="shareBtn" class="share">Share Your Score</button>
+        </div>
+        <div class="rain" id="rain"></div>
+      </section>
+      <aside>
+        <div class="milestone-toast" id="toast">Unlocked: TGE</div>
+        <div class="tube-wrap"><div class="tube-fill" id="fill"></div></div>
+        <div class="ticks" id="ticks"></div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>One Click = Time Taken to Prove once, that’s how fast you blink 😉</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
